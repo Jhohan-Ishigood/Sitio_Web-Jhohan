@@ -1,0 +1,2 @@
+streamlit>=1.35.0
+streamlit-code-editor==0.1.5
